@@ -116,4 +116,4 @@ export default [
   {
     ignores: ['*.config.*']
   }
-]
+];
